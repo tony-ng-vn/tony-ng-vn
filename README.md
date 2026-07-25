@@ -1,7 +1,7 @@
 # Tony Nguyen
 
 ## About me 
-I'm Tony, originally from Vietnam 🇻🇳, and currently exploring the consumer space, specifically on how we, as humans, become closer and able to connect more deeply with people around us. I believe no matter how this world changes, humans are still the core of everything, and I want to create a product where you can find a way back to all the people you connected with and deepened your connection. We meet so many people in life, but I find myself keeping distant from them over and over time, to a point where I just cannot find them again. Imagine what life would be if everywhere you go, you can always find people that cares about you, and people you can genuinely enjoy and be around. Maybe it sounds a little idealistic, but I want to believe we can create a world where we all feel less like strangers and more like friends. I truly hope it's the world we can be in one day
+I’m Tony, originally from Vietnam 🇻🇳, and currently exploring the consumer space, specifically how we, as humans, become closer and connect more deeply with the people around us. We meet so many people throughout our lives, but I find myself becoming distant from them over time, sometimes to the point where I can’t find them again. I keep thinking about what life could look like if we always had a way back to the people we once connected with. A world where, wherever we go, we can find people who care about people and us, and we genuinely enjoy being around. Maybe it sounds a little idealistic, but I want to believe we can create a world where we all feel less like strangers and more like friends. I truly hope it's the world we can be in one day
 
 
 ## A little glimpse
