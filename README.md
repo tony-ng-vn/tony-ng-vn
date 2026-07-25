@@ -2,6 +2,9 @@
 
 Computer Science student building practical software and exploring agentic products.
 
+## Main
+- [Haven](https://github.com/tony-ng-vn/haven) -- A centralize contact directory that allow you find people you conencted with without knowing their name
+
 ## Currently building
 
 - [Beatcut](https://github.com/tony-ng-vn/beatcut) -- Drop in photos and a song to create a video that cuts on the beat, entirely in the browser.
