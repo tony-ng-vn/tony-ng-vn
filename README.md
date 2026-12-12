@@ -5,8 +5,9 @@ I’m Tony, originally from Vietnam 🇻🇳, and currently exploring the consum
 
 
 ## A little glimpse
-- Currently building [Haven](https://inhavens.com/) at Founder Inc Off Season II
-- Incoming SWE Intern at NVIDIA, prev Tesla, Microsoft, and Dow Jones
+- Currently: tinkering
+- Off Campus II Fellow (Founder Inc)
+- ex-NVIDIA, Tesla, Microsoft, and Dow Jones
 - Rising senior (4th year) at University of South Florida, majoring in Computer Science
 
 ## Currently building
